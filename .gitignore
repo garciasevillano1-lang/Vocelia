@@ -1,0 +1,9 @@
+# Los audios de clientes y las claves nunca van al repositorio
+*.mp3
+*.ogg
+*.opus
+*.m4a
+*.wav
+.env
+.env.*
+node_modules/
